@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flame Client - Official Website</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #090909;
+    color: white;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 6%;
+    background: #101010;
+    border-bottom: 1px solid #ff450033;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    font-style: italic;
+    color: #ff651f;
+}
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+}
+nav a:hover {
+    color: #ff6500;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: radial-gradient(
+        ellipse at center,
+        #571600 0%,
+        #180900 45%,
+        #090909 80%
+    );
+}
+.flame {
+    width: 130px;
+    filter: drop-shadow(0 0 25px #ff4500);
+}
+h1 {
+    font-size: clamp(45px, 9vw, 95px);
+    font-style: italic;
+    margin: 20px 0;
+    background: linear-gradient(
+        180deg, #fff36a, #ff8c00, #ff2800
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+p {
+    color: #bdbdbd;
+    line-height: 1.7;
+}
+.tag {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid #ff6500;
+    border-radius: 30px;
+    color: #ff9b42;
+    font-size: 13px;
+}
+.button {
+    display: inline-block;
+    margin: 20px 5px;
+    padding: 16px 32px;
+    background: linear-gradient(90deg, #ff3000, #ff9800);
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.button:hover {
+    box-shadow: 0 0 25px #ff450088;
+}
+section {
+    padding: 65px 7%;
+    max-width: 1300px;
+    margin: auto;
+}
+h2 {
+    font-size: 32px;
+    color: #ff7628;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #151515;
+    border: 1px solid #382015;
+    border-radius: 14px;
+    padding: 28px;
+}
+.card:hover {
+    border-color: #ff6500;
+}
+.card h3 {
+    color: #ff913c;
+}
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #101010;
+    border-top: 1px solid #333;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">FLAME CLIENT</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#status">Status</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+
+    <svg class="flame" viewBox="0 0 100 120">
+        <defs>
+            <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fff36a"/>
+                <stop offset="45%" stop-color="#ff9800"/>
+                <stop offset="100%" stop-color="#ff2500"/>
+            </linearGradient>
+        </defs>
+        <path fill="url(#fire)"
+        d="M52 2 C65 35 95 45 95 78
+        C95 105 75 118 50 118
+        C20 118 5 98 5 76
+        C5 53 23 37 29 20
+        C29 45 40 48 43 55
+        C57 38 58 20 52 2Z"/>
+        <path fill="#ffdf70"
+        d="M51 62 C65 79 73 85 70 98
+        C65 117 35 117 30 98
+        C26 84 43 77 51 62Z"/>
+    </svg>
+
+    <br>
+    <span class="tag">CURRENTLY IN DEVELOPMENT</span>
+
+    <h1>FLAME CLIENT</h1>
+
+    <p>
+        A new way to experience Minecraft Java Edition.
+        <br>
+        Performance. Customization. Community.
+    </p>
+
+    <a class="button" href="#features">Explore Flame Client</a>
+    <a class="button" href="#status">Development Status</a>
+
+</header>
+
+<section id="features">
+    <h2>Planned Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Performance</h3>
+            <p>Performance optimization and improved gaming experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mod Manager</h3>
+            <p>Discover, install and manage compatible Minecraft mods.</p>
+        </div>
+
+        <div class="card">
+            <h3>Social System</h3>
+            <p>Connect with friends and play together.</p>
+        </div>
+
+        <div class="card">
+            <h3>Skin Manager</h3>
+            <p>Manage and customize your Minecraft skins.</p>
+        </div>
+
+        <div class="card">
+            <h3>Customization</h3>
+            <p>Personalize your launcher and gaming experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Microsoft Authentication</h3>
+            <p>Official Microsoft account authentication and Minecraft ownership verification.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Flame Client</h2>
+
+    <p>
+        Flame Client is an independent third-party launcher
+        for Minecraft Java Edition, currently in development.
+    </p>
+
+    <p>
+        The project uses Polyfrost's open-source launcher
+        as its initial technical foundation. Our goal is to
+        develop a distinct launcher with its own visual
+        identity, interface, features and user experience.
+        Applicable open-source licenses and attribution
+        requirements will be respected.
+    </p>
+
+    <p>
+        Flame Client requests access to Minecraft authentication
+        services to allow legitimate Minecraft owners to sign
+        in using their Microsoft accounts, verify game ownership
+        and access supported Minecraft services.
+    </p>
+
+    <p>
+        The launcher is intended to respect the Minecraft EULA
+        and Usage Guidelines. It is not intended to bypass
+        authentication or game ownership requirements.
+    </p>
+</section>
+
+<section id="status">
+    <h2>Development Status</h2>
+
+    <div class="card">
+        <h3>Early Development Preview</h3>
+
+        <p>
+            Flame Client is currently undergoing development
+            and testing.
+        </p>
+
+        <p>
+            Minecraft API approval is required before
+            Microsoft account integration can be completed.
+        </p>
+
+        <p>
+            Public downloads are not available yet.
+            More information will be published as development
+            progresses.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <strong>FLAME CLIENT</strong>
+
+    <p>Copyright &copy; 2026 Flame Client</p>
+
+    <p>
+        NOT AN OFFICIAL MINECRAFT PRODUCT.
+        NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+    </p>
+
+    <p>
+        Minecraft is a trademark of its respective owners.
+        Third-party software remains subject to its applicable licenses.
+    </p>
+</footer>
+
+</body>
+</html>
